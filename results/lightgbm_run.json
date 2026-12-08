@@ -1,0 +1,126 @@
+{
+  "n_jobs": 4,
+  "lightgbm_version": "4.7.0",
+  "params": {
+    "n_estimators": 400,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_child_samples": 50,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "verbose": -1
+  },
+  "point_models": {
+    "lgbm_l2": {
+      "objective": "regression"
+    },
+    "lgbm_huber": {
+      "objective": "huber",
+      "alpha": 2.0
+    }
+  },
+  "quantiles": [
+    0.09999999999999998,
+    0.9
+  ],
+  "val_origins": [
+    "2011-06-20",
+    "2011-06-27",
+    "2011-07-04",
+    "2011-07-11",
+    "2011-07-18",
+    "2011-07-25"
+  ],
+  "test_origins": [
+    "2011-08-22",
+    "2011-08-29",
+    "2011-09-05",
+    "2011-09-12",
+    "2011-09-19",
+    "2011-09-26",
+    "2011-10-03",
+    "2011-10-10",
+    "2011-10-17",
+    "2011-10-24",
+    "2011-10-31",
+    "2011-11-07"
+  ],
+  "conformal": [
+    {
+      "origin": 89,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0,
+      "calibration_coverage_before": 0.809375
+    },
+    {
+      "origin": 90,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0,
+      "calibration_coverage_before": 0.826875
+    },
+    {
+      "origin": 91,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0,
+      "calibration_coverage_before": 0.8014583333333334
+    },
+    {
+      "origin": 92,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0012487112674330059,
+      "calibration_coverage_before": 0.798125
+    },
+    {
+      "origin": 93,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.010210424445881189,
+      "calibration_coverage_before": 0.7910416666666666
+    },
+    {
+      "origin": 94,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0369692980850288,
+      "calibration_coverage_before": 0.771875
+    },
+    {
+      "origin": 95,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.03989780532861224,
+      "calibration_coverage_before": 0.7702083333333334
+    },
+    {
+      "origin": 96,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.019782041198848743,
+      "calibration_coverage_before": 0.7820833333333334
+    },
+    {
+      "origin": 97,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.005001287963326037,
+      "calibration_coverage_before": 0.7958333333333333
+    },
+    {
+      "origin": 98,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.008104146666843504,
+      "calibration_coverage_before": 0.79
+    },
+    {
+      "origin": 99,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.026010059093055204,
+      "calibration_coverage_before": 0.7722916666666667
+    },
+    {
+      "origin": 100,
+      "n_calibration": 4800,
+      "correction_scaled_units": 0.0,
+      "calibration_coverage_before": 0.8120833333333334
+    }
+  ],
+  "val_seconds": 17.7,
+  "test_seconds": 96.6
+}

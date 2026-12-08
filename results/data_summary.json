@@ -1,0 +1,21 @@
+{
+  "raw_clean_product_lines": 1021128,
+  "first_invoice": "2009-12-01 07:45:00",
+  "last_invoice": "2011-12-09 12:50:00",
+  "weeks": 104,
+  "first_week": "2009-12-07",
+  "last_week": "2011-11-28",
+  "products_in_data": 4692,
+  "products_selected": 300,
+  "selection_cutoff_week": "2011-06-20",
+  "selected_share_of_units_all_weeks": 0.3840776258342175,
+  "selected_share_of_revenue_all_weeks": 0.49243493760252793,
+  "example_products": {
+    "22423": "REGENCY CAKESTAND 3 TIER",
+    "85123A": "WHITE HANGING HEART T-LIGHT HOLDER",
+    "85099B": "JUMBO BAG RED RETROSPOT",
+    "47566": "PARTY BUNTING",
+    "84879": "ASSORTED COLOUR BIRD ORNAMENT"
+  },
+  "seconds": 24.4
+}
