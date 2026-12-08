@@ -1,7 +1,7 @@
 [project]
 name = "demand-forecasting-model"
 version = "0.1.0"
-description = "Weekly demand forecasts per product with a global LightGBM model, rolling-origin backtest against naive baselines, and conformal intervals."
+description = "Weekly demand forecasts per product with a global LightGBM model, a rolling-origin backtest against naive baselines and conformal 80% ranges."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"
