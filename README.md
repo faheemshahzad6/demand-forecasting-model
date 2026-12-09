@@ -1,5 +1,7 @@
 # Demand forecasting model
 
+Built and measured by [Coreferent](https://www.coreferent.com): how a global LightGBM forecast compares with simple baselines on 14,400 weekly forecasts. Write-up: [coreferent.com/work/demand-forecasting-model](https://www.coreferent.com/work/demand-forecasting-model). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository forecasts weekly demand for the 300 best-selling products of a UK online
 wholesaler, four weeks ahead, with one gradient-boosted model (LightGBM) trained across all
 products at once. Every forecast comes with an 80% range, and the model is scored in a
